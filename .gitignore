@@ -1,0 +1,15 @@
+Debug/
+Release/
+.settings/
+
+*.o
+*.d
+*.su
+*.map
+*.elf
+*.hex
+*.bin
+*.list
+
+.DS_Store
+Thumbs.db
